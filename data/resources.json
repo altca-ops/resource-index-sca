@@ -1,5 +1,50 @@
 {
   "version": 1,
-  "lastUpdated": null,
-  "resources": []
+  "lastUpdated": "2026-12-04T11:15:07.761Z",
+  "resources": [
+    {
+      "id": "1rIbs78MrBwQKBfytXS2WHmEwUx4rjKo1uCueprYqyMM",
+      "section": "community",
+      "category": "Uncategorised",
+      "title": "About Shizuoka Community - Test Document",
+      "year": "",
+      "unit": "",
+      "part": "",
+      "description": "",
+      "fileType": "docs",
+      "docType": "",
+      "dateAdded": "2026-12-04",
+      "updated": "2026-12-04",
+      "grade": "",
+      "skill": "",
+      "difficulty": "",
+      "prep": "",
+      "keywords": [],
+      "materials": [],
+      "url": "https://docs.google.com/document/d/1rIbs78MrBwQKBfytXS2WHmEwUx4rjKo1uCueprYqyMM/edit?usp=drivesdk",
+      "official": false
+    },
+    {
+      "id": "19WXQGtilZnUwPW7C3K4RvW9RKHD1WpnhF0LdMIo36-k",
+      "section": "teaching",
+      "category": "Uncategorised",
+      "title": "x - Personal Pronouns - Mario Jeopardy!",
+      "year": "1",
+      "unit": "4",
+      "part": "",
+      "description": "",
+      "fileType": "slides",
+      "docType": "",
+      "dateAdded": "2026-12-04",
+      "updated": "2026-12-04",
+      "grade": "",
+      "skill": "",
+      "difficulty": "",
+      "prep": "",
+      "keywords": [],
+      "materials": [],
+      "url": "https://docs.google.com/presentation/d/19WXQGtilZnUwPW7C3K4RvW9RKHD1WpnhF0LdMIo36-k/edit?usp=drivesdk",
+      "official": false
+    }
+  ]
 }
