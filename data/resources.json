@@ -1,5 +1,5 @@
-
-resource-index-sca/
-├── README.md
-└── data/
-    └── resources.json
+{
+  "version": 1,
+  "lastUpdated": null,
+  "resources": []
+}
