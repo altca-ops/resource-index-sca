@@ -1,0 +1,394 @@
+{
+  "version": 3,
+  "imagesFolderId": "",
+  "profiles": {
+    "board": {
+      "label": "English Board",
+      "category": "English Board",
+      "fields": [
+        {
+          "id": "year",
+          "label": "Year",
+          "type": "year"
+        },
+        {
+          "id": "month",
+          "label": "Month",
+          "type": "month"
+        },
+        {
+          "id": "topic",
+          "label": "Topic",
+          "type": "text",
+          "placeholder": "e.g. Winter Holidays",
+          "required": true
+        }
+      ],
+      "name": "{year}.{month}. {topic}",
+      "formats": [
+        "Poster",
+        "Template",
+        "Script",
+        "Slides",
+        "Worksheet",
+        "Handout",
+        "Instructions"
+      ],
+      "folders": [
+        {
+          "label": "English Board (main folder)",
+          "id": "14owbRMQrWDviC4tmA2TbDvCZ17mU2-To"
+        },
+        {
+          "label": "__Gallery",
+          "id": "16sXpCP_fgO0IC-QfXD8aQFEVl6YGcFvb"
+        },
+        {
+          "label": "_Comics",
+          "id": "1hKEpRn0rP-tr0AYyxKcIqJBuHCBOyU3u"
+        },
+        {
+          "label": "_Newsletters",
+          "id": "1qdgxagfTTDVqH4M60E275WgU0n7n7avu"
+        },
+        {
+          "label": "_Posters",
+          "id": "1lhbD91hkDAAnAVnLI0JF7Z5Tm6YbWqul"
+        },
+        {
+          "label": "_Puzzles",
+          "id": "1K64TTezgvB6cyq2nsZLMmCvNamDcpVNu"
+        },
+        {
+          "label": "Abby's English Boards",
+          "id": "1t4_h_5fd3p7Q1arapy3YPI93wqu8yk7M"
+        },
+        {
+          "label": "Board - Amazing Animals",
+          "id": "1WEx6tV0opoYr_P8kGvT-KItw8a4A7Mn8"
+        },
+        {
+          "label": "Board - Chinese Zodiac",
+          "id": "1O9MPoL_MaI4vU3xzaoIN1l30O3HV8eYU"
+        },
+        {
+          "label": "Board - Christmas Time",
+          "id": "1b-xw-ZBU_NW-0u114T23UtB4rWpeCG-A"
+        },
+        {
+          "label": "Board - Emotions",
+          "id": "1R177vYNTucQv3KVgEUk4sg5IXE6T19Bg"
+        },
+        {
+          "label": "Board - Graduation Cherry Blossoms",
+          "id": "1RMPxe3XjpaxrTsLiGV7cKQ6oRPegS9iH"
+        },
+        {
+          "label": "Board - Halloween",
+          "id": "15PB1T0NZpz8PPXXGqyFTzf-b6dIeSA23"
+        },
+        {
+          "label": "Board - Horoscope",
+          "id": "1HNx8mG13hITxW1iHJPdzcjpbe0244_h0"
+        },
+        {
+          "label": "Board - It's Summer",
+          "id": "1Qlr3PRaKwT6ZFlBXEPpaNbQDysXLQb1x"
+        },
+        {
+          "label": "Board - Let's Play Sports",
+          "id": "1VsZjHRgOH6moceyINg3iCQgRZWAxfps1"
+        },
+        {
+          "label": "Board - Love Across the World",
+          "id": "1B64LkfFl8gfiyNqTVJZvTppxKdL1SCxR"
+        },
+        {
+          "label": "Board - Merry Christmas",
+          "id": "1omkKtP4TAvgkWjGStZiIMFg-Nd6AOx5t"
+        },
+        {
+          "label": "Board - New Years",
+          "id": "1PCxnvO6zct1qJYAQS3kH_4zIO41anEaT"
+        },
+        {
+          "label": "Board - Pokemon Quiz",
+          "id": "1nm_W61pAQ4SqI04woQZhK1ErDuRYZhHb"
+        },
+        {
+          "label": "Board - Thanksgiving",
+          "id": "1O_V0KnvzvOXHvbVC5z7O7VV9Lo7VV7dY"
+        },
+        {
+          "label": "Board - Welcome Back to School",
+          "id": "1UbRGtg266Utdm-wPU3O6KDRx0Nwqz3DG"
+        },
+        {
+          "label": "Board - Welcome to Hawaii",
+          "id": "1f-xVPG2SUgFcpuxcOuUv0fHz4zl93Tiq"
+        },
+        {
+          "label": "Maya's English Boards",
+          "id": "1zzYPZ60Ehca_E9FWxpqcJjnGb7pe0kBG"
+        }
+      ]
+    },
+    "day": {
+      "label": "English Day",
+      "category": "English Day",
+      "fields": [
+        {
+          "id": "year",
+          "label": "Year",
+          "type": "year"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "type": "text",
+          "placeholder": "e.g. Halloween",
+          "required": true
+        },
+        {
+          "id": "activity",
+          "label": "Activity (optional)",
+          "type": "text",
+          "placeholder": "e.g. Stations"
+        }
+      ],
+      "name": "{year}. {theme}[ {activity}]",
+      "formats": [
+        "Slides",
+        "Game Materials",
+        "Cards",
+        "Worksheet",
+        "Handout",
+        "Instructions",
+        "Lesson Plan",
+        "Answer Key"
+      ],
+      "folders": [
+        {
+          "label": "English Day (main folder)",
+          "id": "1GKlDcsCbRG8DckJ1XseRcUgvQ9ozrW7X"
+        }
+      ]
+    },
+    "cafe": {
+      "label": "English Cafe",
+      "category": "English Cafe",
+      "fields": [
+        {
+          "id": "date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "id": "theme",
+          "label": "Theme",
+          "type": "text",
+          "placeholder": "e.g. Christmas Around the World",
+          "required": true
+        }
+      ],
+      "name": "{date}. {theme}",
+      "formats": [
+        "Slides",
+        "Presentation",
+        "Handout",
+        "Worksheet",
+        "Game Materials",
+        "Instructions",
+        "Lesson Plan"
+      ],
+      "folders": [
+        {
+          "label": "English Cafe (main folder)",
+          "id": "1QREuQ05RtnbOi9vI6YwYetoLwCJ5n950"
+        },
+        {
+          "label": "Escape Room Ideas",
+          "id": "1MHr0_O8M1iMI78tOsAInPF1AA1TxsXQI"
+        },
+        {
+          "label": "Jenga",
+          "id": "1aN5tTSlf5pRX1Kl7xoz4B5flRQBLmCsc"
+        },
+        {
+          "label": "Ring of Fire",
+          "id": "1qO_sDZfYNH5yICRBCrb3IBw74PxYm9cj"
+        },
+        {
+          "label": "Spoons",
+          "id": "1sOymJhYxGzvyr-URGqaViuCiuljGWWUt"
+        },
+        {
+          "label": "Subtitled Videos",
+          "id": "1cd5khwRcg6OJu6o0HvU7yxumQejwWLoy"
+        },
+        {
+          "label": "Telephone Pictionary",
+          "id": "1bLacP_7JYX4wDwnbDEpQa9CkuBagwUqU"
+        }
+      ]
+    },
+    "books": {
+      "label": "Books",
+      "category": "Books",
+      "fields": [
+        {
+          "id": "title",
+          "label": "Book title",
+          "type": "text",
+          "placeholder": "e.g. The Very Hungry Caterpillar",
+          "required": true
+        },
+        {
+          "id": "author",
+          "label": "Author (optional)",
+          "type": "text",
+          "placeholder": "e.g. Eric Carle"
+        }
+      ],
+      "name": "{title}[ ({author})]",
+      "formats": [
+        "Lesson Plan",
+        "Worksheet",
+        "Slides",
+        "Handout",
+        "Cards",
+        "Answer Key",
+        "Activity Guide"
+      ],
+      "folders": [
+        {
+          "label": "Books (main folder)",
+          "id": "1xNHr3wBB0Kz3bE-VJkK8TR85AYYeTBwq"
+        }
+      ]
+    }
+  },
+  "specials": {
+    "DL": "Daily Life",
+    "LR": "Let's Read",
+    "AG": "Active Grammar"
+  },
+  "levels": {
+    "jhs": {
+      "label": "Junior High School",
+      "years": [
+        1,
+        2,
+        3
+      ],
+      "parts": true,
+      "specials": true
+    },
+    "elem": {
+      "label": "Elementary School",
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "parts": false,
+      "specials": false
+    }
+  },
+  "folders": {
+    "jhs1": {
+      "level": "jhs",
+      "label": "1 年生 (Year 1)",
+      "id": "11yuLV__-CJoGYwGwmxaTwPRhcZrwbe0B"
+    },
+    "jhs2": {
+      "level": "jhs",
+      "label": "2 年生 (Year 2)",
+      "id": "19jCkp3ZA_Q9SkekmEJrbiq5TIXEov241"
+    },
+    "jhs3": {
+      "level": "jhs",
+      "label": "3 年生 (Year 3)",
+      "id": "11mlolfLrSIY3XHKEuaZlZZue3eVo5PBB"
+    },
+    "jhsMulti": {
+      "level": "jhs",
+      "label": "Multi-Purpose",
+      "id": "1cY73L2sV72Ydsh4RjVqBMap-lSz85XNQ"
+    },
+    "jhsCultural": {
+      "level": "jhs",
+      "label": "Cultural Lessons",
+      "id": "1wA55YV3bMh2RIxSoRnEtPHNkmhhPG7CB"
+    },
+    "jhsOld": {
+      "level": "jhs",
+      "label": "Old Textbooks (2021)",
+      "id": "18IgdmC1tivksDMghqHjJjewFlda6PkPT"
+    },
+    "elem12": {
+      "level": "elem",
+      "label": "1・2 年生 (Years 1–2)",
+      "id": "1Gx-Ydfz1d6d9ck1oOMZhZ_6yBRX0fyDw"
+    },
+    "elem3": {
+      "level": "elem",
+      "label": "3 年生 (Year 3)",
+      "id": "1jqPW6IqU0FmGTyBnJGrmkOJYzRggV2-s"
+    },
+    "elem4": {
+      "level": "elem",
+      "label": "4 年生 (Year 4)",
+      "id": "1vE98eL2WmSlUoT5W7O_PVVVErEIoGEzg"
+    },
+    "elem5": {
+      "level": "elem",
+      "label": "5 年生 (Year 5)",
+      "id": "1sZpjq-Jj1gIKtb1P4sWHPBGQO4OCMKg3"
+    },
+    "elem6": {
+      "level": "elem",
+      "label": "6 年生 (Year 6)",
+      "id": "1-gFtQC6gMUX3BWPr6WubwkJqc-5WogAw"
+    },
+    "elemMulti": {
+      "level": "elem",
+      "label": "Multi-Purpose",
+      "id": "1ul7gZ-zjlWS5MMhj57XJLBPXTvwpsoHp"
+    },
+    "elemCultural": {
+      "level": "elem",
+      "label": "Cultural Lessons",
+      "id": "15LPquM3w6_aNJmLulS9yYmLlzvcm1TmW"
+    },
+    "elemOld": {
+      "level": "elem",
+      "label": "Old Textbooks (2020)",
+      "id": "1pYI5Vbj_w25lTB8eWU693fPffSeiy47Y"
+    }
+  },
+  "formats": [
+    "Slides",
+    "Presentation",
+    "Worksheet",
+    "Game Materials",
+    "Cards",
+    "Answer Key",
+    "Handout",
+    "Instructions",
+    "Lesson Plan"
+  ],
+  "types": [
+    "Review",
+    "Jeopardy",
+    "Information Gap",
+    "Game",
+    "Quiz",
+    "Bingo",
+    "Speaking Activity",
+    "Warm-Up"
+  ]
+}
