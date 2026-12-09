@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-12-09T04:41:08.798Z",
+  "lastUpdated": "2026-12-09T04:51:21.532Z",
   "resources": [
     {
       "id": "1apZceVn0S7qEC7xahUZwixYnCuL2H1wLAl6gp8VvdME",
@@ -241,7 +241,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/presentation/d/1AOLTvyy7vPH-asP0f5lZb3zarCXJ6a3uH5oCaidAYqk/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0009.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -268,7 +268,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/presentation/d/1KpfAcOO9nwxdwaEEpcQwpg4cMx1R0glq2Stt6e_ocVU/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0010.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -295,7 +295,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://drive.google.com/file/d/1ohc4iLPaGn1CDgdY3bX_cSaNaHi7-Aw-/view?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0011.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -322,7 +322,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/presentation/d/1nfZCDMUZzEY_aB9EIcmq5KfDsunb3IlwuXPkOIOGduQ/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0012.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -349,7 +349,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/presentation/d/1arbmZL789Yk5C6VV7o2mJlJQLfL1bVBBDyDYpWu9Qr4/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0013.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -376,7 +376,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/presentation/d/1ohH2AYnFUOg3v1267v60q1UNqY9OMcdVKucyxPAAFV8/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0014.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -403,7 +403,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/document/d/1mCnpv4SKSxVko4Vkm_5xS_jeRvtkYT_Xf2e7D_EvKqE/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0015.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -430,7 +430,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/document/d/1g2rTJzr0QRjHT0ofzPFOdwQcDhBjcKMBn1BvOFhQR5I/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0016.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -511,7 +511,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/document/d/1RYaKcQefwnday8qailXa4FeJnQgNZQj72TXl64WeMio/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0016.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -565,7 +565,7 @@
       "keywords": [],
       "materials": [],
       "url": "https://docs.google.com/document/d/1pCPC5UUKLKeI8Ku-zx2qFZaFC3vxFDKuvw0rcC4Mc7I/edit?usp=drivesdk",
-      "image": "",
+      "image": "img/A-0016.png?v=20261209135056",
       "period": "",
       "official": false
     },
@@ -95201,7 +95201,7 @@
       "resourceId": "R-3318",
       "section": "teaching",
       "category": "Junior High School",
-      "title": "HWG! 1-1 I am 3 Hints Quiz Read Write Run のコピー",
+      "title": "1 I am 3 Hints Quiz Read Write Run",
       "format": "",
       "year": "1",
       "unit": "1",
@@ -95210,7 +95210,7 @@
       "fileType": "slides",
       "docType": "",
       "dateAdded": "2026-08-27",
-      "updated": "2026-08-27",
+      "updated": "2026-12-09",
       "grade": "Junior High School",
       "skill": "",
       "difficulty": "",
